@@ -1,1 +1,2 @@
 - 2026-10-22 fix: correct off-by-one in pagination
+- 2026-11-29 fix: type narrowing in handler
