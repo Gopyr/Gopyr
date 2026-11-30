@@ -3,7 +3,7 @@
 </div>
 
 <p align="center">
-  <img src="./assets/banner-madara.gif" alt="Anime banner" width="100%" />
+  <img src="./assets/banner-itachi-crow.gif" alt="Anime banner" width="100%" />
 </p>
 
 ## 🐍 Contributions
