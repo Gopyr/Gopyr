@@ -1,0 +1,1 @@
+- 2026-11-30 fix: null check before session read
