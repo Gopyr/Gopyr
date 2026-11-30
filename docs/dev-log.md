@@ -1,1 +1,2 @@
 - 2026-11-18 docs: expand quickstart section
+- 2026-11-30 docs: fix typo in comments
